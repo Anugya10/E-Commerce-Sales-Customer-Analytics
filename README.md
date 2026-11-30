@@ -258,4 +258,4 @@ It combines data preparation, database management, SQL analysis, data modeling, 
 **Anugya Singhal**
 Power BI Developer | Data Analyst
 
-**Technologies:** Power BI, SQL, MySQL, Python, Pandas, DAX, and Excel
+**Technologies:** Power BI, SQL, MySQL, Python, Pandas, and DAX
