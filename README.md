@@ -6,9 +6,7 @@
 ![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?logo=mysql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-DAX-F2C811?logo=powerbi&logoColor=black)
 
-Five years of e-commerce orders (2021–2025) turned into a clean relational database, 18 SQL business questions and a 4-page interactive Power BI report. The report answers one question for leadership: **is the business growing, and what is holding it back?**
-
-📄 **[Read the full Insights & Recommendations report (PDF)](Ecommerce_Insights_and_Recommendations.pdf)**
+Five years of e-commerce orders (2021–2025) turned into a clean relational database, 18 SQL business questions, and a 4-page interactive Power BI report. The report answers one question for leadership: ** Is the business growing, and what is holding it back?**
 
 ---
 
