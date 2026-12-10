@@ -30,15 +30,11 @@ Five years of e-commerce orders (2021–2025) turned into a clean relational dat
 The business sells 48 products in 6 categories across 12 Indian cities. Raw order data arrives as one nested JSON file, so nobody could easily answer:
 
 - Is revenue growing because we sell **more**, or because we charge **more**?
-- Which products, categories and cities really drive revenue?
+- Which products, categories, and cities really drive revenue?
 - Who are our most valuable customers, and what makes them valuable?
 - How much money do failed payments cost us, and which payment method is the problem?
 
 ---
-
-## 🏗️ Architecture
-
-![Architecture](images/architecture.png)
 
 | Step | Tool | What happens |
 |---|---|---|
@@ -136,10 +132,10 @@ Star schema built on MySQL views, at order-line grain:
 - **Time intelligence:** last year, YoY %, previous month, MoM %
 - **Pareto analysis** with a cumulative revenue % measure and 80% reference line
 - **Conditional colours** driven by DAX to highlight the best and worst bar in each chart
-- **Dynamic KPI labels**, e.g. "▲ 0.5% vs last year", "4.2% of revenue failed"
+- **Dynamic KPI labels**, e.g., "▲ 0.5% vs last year", "4.2% of revenue failed"
 - **Insight-led titles** on every chart, e.g. "Net Banking has the highest failure rate", "Electronics brings half of all revenue"
 - Customer **order bands** (calculated column) for frequency segmentation
-- Slicers for category, year, city and revenue basis, plus page navigation
+- Slicers for category, year, city, and revenue basis, plus page navigation
 
 **Key measures:** Gross Revenue, Net Revenue, Failed Revenue, Total Orders, AOV, Total Customers, Avg Revenue per Customer, Payment Success Rate, Failure Rate, Revenue LY, Revenue YoY %, Revenue MoM %, Category Share, Cumulative Revenue %, Product Revenue Rank, Failed Revenue Change.
 
@@ -147,7 +143,7 @@ Star schema built on MySQL views, at order-line grain:
 
 ## 💡 Key insights
 
-1. **Growth is price-led and has stalled.** Revenue rose 14.2% from 2021 to 2025 while orders rose only 2.1%. Unit prices went up 14–16% on every product. In 2025 revenue grew just 0.5% and orders fell 1.7%.
+1. **Growth is price-led and has stalled.** Revenue rose 14.2% from 2021 to 2025 while orders rose only 2.1%. Unit prices went up 14–16% on every product. In 2025, revenue grew just 0.5%, and orders fell 1.7%.
 2. **Electronics is half the business.** It earns 53.5% of revenue from 17% of units. Four electronics products alone make 43.6% of revenue, and 18 of 48 products make 80%.
 3. **A loyal core drives value.** 25% of customers (26+ orders) bring in 50.4% of revenue and spend 4.3x more than low-frequency customers. Basket size is the same in every group, so frequency is what matters.
 4. **New customers have almost stopped.** 2,286 of 2,499 customers first ordered in 2021; only 3 new customers joined in 2025.
@@ -168,52 +164,6 @@ Star schema built on MySQL views, at order-line grain:
 | 7 | Raise order frequency in high-customer, low-spend cities (Delhi, Jaipur, Surat) | Medium |
 | 8 | Review falling products: Sneakers (−18%), Face Wash and Skipping Rope (−12%) | Low |
 
-Full analysis, every chart and the reasoning behind each recommendation are in the **[Insights & Recommendations PDF](Ecommerce_Insights_and_Recommendations.pdf)**.
-
----
-
-## 📁 Repository structure
-
-```
-ecommerce-sales-customer-analytics/
-├── data/
-│   └── ecommerce_50000_orders_2021_2025.json
-├── python/
-│   └── Python_script.ipynb              # JSON → pandas → MySQL
-├── sql/
-│   └── Python_sql_Project.sql           # 18 business questions
-├── powerbi/
-│   └── E_Com_Sales_Report.pbix
-├── images/
-│   ├── architecture.png
-│   └── (report page screenshots)
-├── Ecommerce_Insights_and_Recommendations.pdf
-├── Project_Overview.pdf
-└── README.md
-```
-
----
-
-## ▶️ How to run
-
-1. **Set up MySQL** and create a database named `files`.
-2. **Set your database password** as an environment variable (never hard-code it):
-   ```bash
-   export MYSQL_PWD="your_password"
-   ```
-   In the notebook:
-   ```python
-   import os
-   from urllib.parse import quote_plus
-   from sqlalchemy import create_engine
-   pwd = quote_plus(os.environ["MYSQL_PWD"])
-   engine = create_engine(f"mysql+pymysql://root:{pwd}@127.0.0.1:3306/files")
-   ```
-3. **Install the packages:** `pip install pandas sqlalchemy pymysql`
-4. **Run the notebook** top to bottom. The last cell prints a row-count check for all 5 tables.
-5. **Run the SQL file** in MySQL Workbench to see the business answers.
-6. **Open the `.pbix`** in Power BI Desktop, point the MySQL source to your server and click **Refresh**.
-
 ---
 
 ## 🛠️ Skills demonstrated
@@ -226,6 +176,4 @@ ecommerce-sales-customer-analytics/
 
 **Anugya Singhal** · Data Analyst (Power BI | SQL | Python)
 
-🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) · 🔗 [Portfolio](https://github.com/your-username)
-
-> *Dataset is synthetic and created for portfolio purposes. It does not represent any real company.*
+🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) 
