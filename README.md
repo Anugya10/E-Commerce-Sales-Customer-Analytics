@@ -131,11 +131,13 @@ Star schema built on MySQL views, at order-line grain:
 - **Pareto analysis** with a cumulative revenue % measure and 80% reference line
 - **Conditional colours** driven by DAX to highlight the best and worst bar in each chart
 - **Dynamic KPI labels**, e.g., "▲ 0.5% vs last year", "4.2% of revenue failed"
-- **Insight-led titles** on every chart, e.g. "Net Banking has the highest failure rate", "Electronics brings half of all revenue"
+- **Insight-led titles** on every chart, e.g., "Net Banking has the highest failure rate", "Electronics brings half of all revenue"
 - Customer **order bands** (calculated column) for frequency segmentation
 - Slicers for category, year, city, and revenue basis, plus page navigation
 
 **Key measures:** Gross Revenue, Net Revenue, Failed Revenue, Total Orders, AOV, Total Customers, Avg Revenue per Customer, Payment Success Rate, Failure Rate, Revenue LY, Revenue YoY %, Revenue MoM %, Category Share, Cumulative Revenue %, Product Revenue Rank, Failed Revenue Change.
+
+[Interactive Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiNzFkMzljOTctZWM3Mi00NDBiLTk3NzEtZWI2MTU2ZGRhNjkyIiwidCI6IjkwMTlmNmMwLTllYjQtNDc2Ny05OTZmLWI2MzBkNjUxNGIzNyJ9)
 
 ---
 
